@@ -1,0 +1,36 @@
+syntax = "proto3";
+
+package Employee;
+
+option csharp_namespace = "EmployeeService";
+import "common.proto";
+
+
+service DeptManager{
+    rpc AddDepartment(AddDepartmentRequest) returns (AddDepartmentResponse);
+    rpc FetchDepartment(Empty) returns (DepartmentListResponse);
+}
+
+
+message DepartmentListResponse{
+    repeated DeptAll dept = 1;
+}
+
+
+
+message AddDepartmentRequest{
+    int32 deptno = 1;
+    string dname = 2;
+    string location =3;
+}
+
+message AddDepartmentResponse{
+    int32 confirmation_code=1;
+}
+
+message DeptAll{
+    int32 deptno = 1;
+    string dname = 2;
+    string location =3;
+}
+

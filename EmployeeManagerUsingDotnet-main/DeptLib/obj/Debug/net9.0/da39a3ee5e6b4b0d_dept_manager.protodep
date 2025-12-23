@@ -1,0 +1,3 @@
+obj/Debug/net9.0/DeptManager.cs \
+obj/Debug/net9.0/DeptManagerGrpc.cs: common.proto\
+ dept_manager.proto

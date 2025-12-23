@@ -1,0 +1,6 @@
+syntax = "proto3";
+package Employee;
+
+option csharp_namespace = "EmployeeService";
+
+message Empty {}

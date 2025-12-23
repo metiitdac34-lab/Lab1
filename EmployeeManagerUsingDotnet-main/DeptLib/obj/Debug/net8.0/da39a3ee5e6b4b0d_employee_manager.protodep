@@ -1,0 +1,3 @@
+obj/Debug/net8.0/EmployeeManager.cs \
+obj/Debug/net8.0/EmployeeManagerGrpc.cs: common.proto\
+ employee_manager.proto

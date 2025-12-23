@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "yIoM5CxBoUY=",
+  "success": true,
+  "projectFilePath": "/home/cdac/pranav/EmployeeManagerUsingDotnet-main/DeptLib/Employee.csproj",
+  "expectedPackageFiles": [
+    "/home/cdac/.nuget/packages/google.protobuf/3.33.2/google.protobuf.3.33.2.nupkg.sha512",
+    "/home/cdac/.nuget/packages/grpc/2.46.6/grpc.2.46.6.nupkg.sha512",
+    "/home/cdac/.nuget/packages/grpc.core/2.46.6/grpc.core.2.46.6.nupkg.sha512",
+    "/home/cdac/.nuget/packages/grpc.core.api/2.46.6/grpc.core.api.2.46.6.nupkg.sha512",
+    "/home/cdac/.nuget/packages/grpc.tools/2.76.0/grpc.tools.2.76.0.nupkg.sha512",
+    "/home/cdac/.nuget/packages/system.memory/4.5.3/system.memory.4.5.3.nupkg.sha512"
+  ],
+  "logs": []
+}

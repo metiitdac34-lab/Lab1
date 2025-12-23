@@ -1,0 +1,48 @@
+syntax = "proto3";
+
+package Employee;
+
+option csharp_namespace = "EmployeeService"; 
+import "common.proto";
+
+
+service EmpManager {
+  rpc AddEmployee(AddEmployeeRequest) returns (AddEmployeeResponse);
+  rpc FetchEmployee(FetchByDeptRequest) returns (stream DeptEmps);
+  rpc FetchAllEmployees(Empty) returns (EmployeeListResponse);
+  rpc FetchEmployeeById(EmpByIdRequest) returns (DeptEmps);
+}
+
+message EmployeeListResponse {
+  repeated DeptEmps employees = 1;
+}
+
+message EmpByIdRequest {
+  int32 empno = 1;
+}
+
+
+
+message AddEmployeeRequest {
+  int32 empno = 1;
+  string ename = 2;
+  double salary = 3;
+  double comm = 4;
+  int32 deptno = 5;
+}
+
+message AddEmployeeResponse {
+  int32 confirmation_code = 1;
+}
+
+message FetchByDeptRequest {
+  int32 deptno = 1;
+}
+
+message DeptEmps {
+  int32 empno = 1;
+  string ename = 2;
+  double salary = 3;
+  double comm = 4;
+  int32 deptno = 5;
+}
